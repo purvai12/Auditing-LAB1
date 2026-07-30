@@ -1,0 +1,24 @@
+{
+  "name": "scs-lab",
+  "version": "1.0.0",
+  "description": "Hands-on labs reproducing four famous smart-contract hacks with vulnerable contracts, fixes, and tests.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test",
+    "test:reentrancy": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/01-reentrancy.test.js",
+    "test:access": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/02-access-control.test.js",
+    "test:access-control": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/02-access-control.test.js",
+    "test:signature": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/03-signature-verification.test.js",
+    "test:signature-verification": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/03-signature-verification.test.js",
+    "test:privilege": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/04-privilege-trap.test.js",
+    "test:privilege-trap": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" test test/04-privilege-trap.test.js",
+    "compile": "node \"./node_modules/hardhat/internal/cli/bootstrap.js\" compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
