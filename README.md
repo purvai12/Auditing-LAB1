@@ -55,7 +55,7 @@ The secure implementation uses:
 - ReentrancyGuard-style protection.
 
 ### Test Result
-[![Reentrancy Test](./screenshots/reentrancy.png)](./screenshots/reentrancy.png)
+[![Reentrancy Test]![alt text](screenshots/reentrancy.png)]
 
 ---
 
@@ -74,7 +74,7 @@ The secure implementation:
 - Enforces sorted validator addresses before accepting signatures.
 
 ### Test Result
-[![Duplicate Signature Test](./screenshots/signature-verification.png)](./screenshots/signature-verification.png)
+[![Duplicate Signature Test]![alt text](screenshots/signature-verification.png)]
 
 ---
 
@@ -93,7 +93,7 @@ The secure implementation:
 - Uses immutable storage so the verifier cannot be modified.
 
 ### Test Result
-[![Token Bridge Test](./screenshots/access-control.png)](./screenshots/access-control.png)
+[![Token Bridge Test]![alt text](screenshots/access-control.png)]
 
 ---
 
@@ -112,7 +112,7 @@ The secure implementation:
 - Allows only explicitly permitted cross-chain calls.
 
 ### Test Result
-[![Privilege Trap Test](./screenshots/privilege-trap.png)](./screenshots/privilege-trap.png)
+[![Privilege Trap Test]![alt text](screenshots/privilege-trap.png)]
 
 ---
 
