@@ -128,10 +128,6 @@ The following image shows the test run output captured on the host machine:
 
 ![Running Tests](screenshots/running-tests.png)
 
-If the image doesn't render on GitHub, open the raw image directly:
-
-https://raw.githubusercontent.com/purvai12/Auditing-LAB1/main/screenshots/running-tests.png
-
 ## Installation
 
 Install all project dependencies:
