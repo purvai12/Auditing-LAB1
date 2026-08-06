@@ -126,9 +126,12 @@ Smart-Contract-Security-Labs/
 
 The following image shows the test run output captured on the host machine:
 
-![Running Tests](screenshots/Screenshot 2026-08-06 234141.png)
+![Running Tests](screenshots/running-tests.png)
 
-```
+If the image doesn't render on GitHub, open the raw image directly:
+
+https://raw.githubusercontent.com/purvai12/Auditing-LAB1/main/screenshots/running-tests.png
+
 ## Installation
 
 Install all project dependencies:
