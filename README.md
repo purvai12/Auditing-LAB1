@@ -54,9 +54,6 @@ The secure implementation uses:
 - Checks-Effects-Interactions (CEI) pattern.
 - ReentrancyGuard-style protection.
 
-### Test Result
-[![Reentrancy Test]![alt text](screenshots/reentrancy.png)]
-
 ---
 
 ## Lab 2 - Duplicate Signature Bug (Ronin Bridge)
@@ -72,9 +69,6 @@ The secure implementation:
 
 - Requires validator signatures to be distinct.
 - Enforces sorted validator addresses before accepting signatures.
-
-### Test Result
-[![Duplicate Signature Test]![alt text](screenshots/signature-verification.png)]
 
 ---
 
@@ -92,9 +86,6 @@ The secure implementation:
 - Stores a trusted verifier during deployment.
 - Uses immutable storage so the verifier cannot be modified.
 
-### Test Result
-[![Token Bridge Test]![alt text](screenshots/access-control.png)]
-
 ---
 
 ## Lab 4 - Privilege Trap (Poly Network)
@@ -110,9 +101,6 @@ The secure implementation:
 
 - Uses a whitelist of approved target contracts and function selectors.
 - Allows only explicitly permitted cross-chain calls.
-
-### Test Result
-[![Privilege Trap Test]![alt text](screenshots/privilege-trap.png)]
 
 ---
 
@@ -134,17 +122,13 @@ Smart-Contract-Security-Labs/
 
 ---
 
-## Screenshots
+## Running Tests Screenshot
 
-The `screenshots/` folder contains visual test results and demonstration images for each lab:
+The following image shows the test run output captured on the host machine:
 
-- `reentrancy.png` - Lab 1 reentrancy exploit test result.
-- `access-control.png` - Lab 2 duplicate signature verification test result.
-- `signature-verification.png` - Lab 3 token bridge verification test result.
-- `privilege-trap.png` - Lab 4 privilege trap test result.
+![Running Tests](screenshots/Screenshot 2026-08-06 234141.png)
 
----
-
+```
 ## Installation
 
 Install all project dependencies:
@@ -180,7 +164,7 @@ npm run test:reentrancy
 ### Lab 2 - Duplicate Signature Bug
 
 ```bash
-npm run test:access
+npm run test:access-control
 ```
 
 ### Lab 3 - Wormhole Token Bridge
@@ -192,7 +176,7 @@ npx hardhat test test/03-signature-verification.test.js
 ### Lab 4 - Privilege Trap
 
 ```bash
-npm run test:privilege
+npm run test:privilege-trap
 ```
 
 ---
